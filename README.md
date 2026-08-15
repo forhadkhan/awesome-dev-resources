@@ -8,7 +8,6 @@
 - [Bootstrap](https://getbootstrap.com) – Feature-rich front‑end toolkit for responsive, mobile-first projects. 
 
 ### React Component Libraries 
-- [**ui**verse](https://uiverse.io/) - The Largest Library of Open-Source UI. Community-built library of UI elements. Copy as HTML/CSS, Tailwind, React and Figma. 
 - [Shadcn UI](https://ui.shadcn.com/) – Beautiful, customizable components built with Tailwind CSS and Radix UI. 
   - [cult ui](https://www.cult-ui.com/) - Shadcn compatible blocks, full stack nextjs templates and more. Built by design engineers, configured for vibe coding. 
 - [Base UI](https://base-ui.com/react/overview/quick-start) - Unstyled UI components, built to last.
@@ -26,6 +25,12 @@
 - [Kokonut UI](https://kokonutui.com/) - Modern UI components built with Tailwind CSS, shadcn/ui, and Motion to use on your Websites.
 - [Float UI](https://floatui.com/) - Build and ship fast with Tailwind CSS UI components for HTML, React, Svelte, and Vue.
 
+#### Animations
+- [React Bits](https://reactbits.dev/) - Highly customizable animated components & backgrounds that drop into your project and instantly make it stand out
+
+#### Community & Inspirations
+- [21st.dev](https://21st.dev/) - 12,000+ crafted React components, templates, and shadcn themes. Built by real design engineers.
+- [**ui**verse](https://uiverse.io/) - The Largest Library of Open-Source UI. Community-built library of UI elements. Copy as HTML/CSS, Tailwind, React and Figma. 
 
 ### Icons
 - [Lucide Icons](https://lucide.dev/) – Clean, consistent open‑source icon set.
