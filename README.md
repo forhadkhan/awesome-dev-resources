@@ -33,8 +33,14 @@
 - [**ui**verse](https://uiverse.io/) - The Largest Library of Open-Source UI. Community-built library of UI elements. Copy as HTML/CSS, Tailwind, React and Figma. 
 
 ### Icons
+**Simple SVG Icons:**
 - [Lucide Icons](https://lucide.dev/) – Clean, consistent open‑source icon set.
+- [Phosphor](https://phosphoricons.com/) - a flexible icon family for interfaces, diagrams, presentations — whatever, really.
 - [Remix Icon](https://remixicon.com/) – Delightful icon system available as SVG, React, Vue, and CSS libraries.
+- [iconoir](https://iconoir.com/) - A high-quality selection of free icons.
+**Brand Icons:**
+- [theSVG](https://thesvg.org/) - Color SVG Brand Icons
+- [Simple Icons](https://simpleicons.org/) - Mono SVG icons for popular brands 
 
 ### 3D 
 - [Spline](https://community.spline.design/) - Spline Community to discover ready-made templates, remix creative projects, and kickstart your own 3D designs.
