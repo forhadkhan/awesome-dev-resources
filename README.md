@@ -38,6 +38,7 @@
 - [Phosphor](https://phosphoricons.com/) - a flexible icon family for interfaces, diagrams, presentations — whatever, really.
 - [Remix Icon](https://remixicon.com/) – Delightful icon system available as SVG, React, Vue, and CSS libraries.
 - [iconoir](https://iconoir.com/) - A high-quality selection of free icons.
+
 **Brand Icons:**
 - [theSVG](https://thesvg.org/) - Color SVG Brand Icons
 - [Simple Icons](https://simpleicons.org/) - Mono SVG icons for popular brands 
