@@ -79,6 +79,11 @@
 
 -------
 
+## Testing & QA
+- [Agent QA](https://github.com/vostride/agent-qa) - Natural-language web and mobile regression testing with persistent test memory, MCP, and agent-skill integrations.
+
+-------
+
 ## Deployment & Hosting
 - [Vercel](https://vercel.com/) – Cloud platform for frontend frameworks with automatic CI/CD and preview deployments.
 - [Netlify](https://www.netlify.com/) – All‑in‑one platform for deploying modern web projects with built‑in automation.
